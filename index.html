@@ -1,0 +1,1214 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Snoor × Jagat | Our Little Universe 2027 ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#080817;
+    color:white;
+    font-family:'DM Sans',sans-serif;
+    overflow-x:hidden;
+}
+
+:root{
+    --pink:#ff79b0;
+    --purple:#a98bff;
+    --white:#fff4fa;
+}
+
+#stars{
+    position:fixed;
+    inset:0;
+    z-index:-2;
+    pointer-events:none;
+}
+
+.aurora{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    z-index:-1;
+    background:
+    radial-gradient(ellipse at 20% 20%,#6e328b30,transparent 45%),
+    radial-gradient(ellipse at 80% 60%,#ff438b20,transparent 45%),
+    radial-gradient(ellipse at 50% 100%,#4130a530,transparent 50%);
+}
+
+section{
+    min-height:100vh;
+    padding:100px 22px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    position:relative;
+}
+
+.script{
+    font-family:'Great Vibes',cursive;
+    color:var(--pink);
+    font-size:clamp(38px,8vw,75px);
+}
+
+h1,h2{
+    font-family:'Playfair Display',serif;
+}
+
+h2{
+    font-size:clamp(30px,6vw,48px);
+    margin:15px 0;
+}
+
+p{
+    line-height:1.8;
+    color:#d9d2e7;
+}
+
+.small-title{
+    color:var(--pink);
+    text-transform:uppercase;
+    letter-spacing:4px;
+    font-size:11px;
+    font-weight:bold;
+}
+
+.btn{
+    padding:15px 28px;
+    background:linear-gradient(120deg,#ff6baf,#a77bff);
+    border:0;
+    border-radius:50px;
+    color:white;
+    font-weight:bold;
+    font-size:14px;
+    cursor:pointer;
+    box-shadow:0 5px 30px #ff79b055;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px) scale(1.04);
+    box-shadow:0 8px 35px #ff79b080;
+}
+
+.glass{
+    background:linear-gradient(135deg,#ffffff12,#ffffff05);
+    border:1px solid #ffffff20;
+    backdrop-filter:blur(15px);
+    border-radius:24px;
+    padding:30px;
+    box-shadow:0 15px 50px #00000030;
+}
+
+/* INTRO */
+
+#intro{
+    min-height:100svh;
+}
+
+.moon{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    background:#fff3d0;
+    box-shadow:0 0 30px #fff2c9,0 0 100px #ffe6a955;
+    margin-bottom:35px;
+    animation:moon 4s infinite alternate;
+}
+
+@keyframes moon{
+    to{transform:translateY(-12px);box-shadow:0 0 50px #fff2c9,0 0 130px #ffe6a977;}
+}
+
+.intro-text{
+    font-size:14px;
+    margin:15px 0 30px;
+}
+
+.heart{
+    color:#ff70aa;
+    display:inline-block;
+    animation:heartbeat 1.3s infinite;
+}
+
+@keyframes heartbeat{
+    50%{transform:scale(1.3);}
+}
+
+/* COUNTDOWN */
+
+.countdown{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+    margin:30px 0;
+}
+
+.time-box{
+    width:75px;
+    padding:17px 5px;
+    border:1px solid #ffffff25;
+    border-radius:15px;
+    background:#ffffff0c;
+}
+
+.time-box strong{
+    display:block;
+    font-size:25px;
+    color:var(--pink);
+}
+
+.time-box span{
+    font-size:10px;
+    color:#bdb5ca;
+}
+
+/* LETTER */
+
+.letter{
+    max-width:650px;
+    text-align:left;
+    margin-top:25px;
+    padding:35px;
+    line-height:2;
+}
+
+.letter p{
+    margin:12px 0;
+}
+
+.signature{
+    font-family:'Great Vibes',cursive;
+    color:var(--pink);
+    font-size:35px;
+    text-align:right;
+}
+
+/* CARDS */
+
+.grid{
+    width:100%;
+    max-width:950px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:18px;
+    margin-top:35px;
+}
+
+.card{
+    padding:28px 20px;
+    text-align:center;
+    transition:.4s;
+    cursor:default;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    border-color:#ff79b080;
+}
+
+.card .emoji{
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    font-family:'Playfair Display',serif;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:13px;
+}
+
+/* ROAST */
+
+.roast-card{
+    max-width:500px;
+    width:100%;
+    margin:30px 0;
+    min-height:220px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+
+.roast-card h3{
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+.roast-card p{
+    font-size:16px;
+}
+
+/* PROMISES */
+
+.promise{
+    max-width:550px;
+    width:100%;
+    padding:18px;
+    margin:8px;
+    text-align:left;
+    font-size:14px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.promise:hover{
+    background:#ff79b020;
+}
+
+.promise.done{
+    border-color:#ff79b0;
+    background:#ff79b015;
+}
+
+.promise.done span{
+    text-decoration:line-through;
+    opacity:.6;
+}
+
+/* QUIZ */
+
+.quiz{
+    max-width:500px;
+    width:100%;
+    margin-top:30px;
+}
+
+.quiz button{
+    width:100%;
+    margin:8px 0;
+    padding:14px;
+    background:#ffffff0c;
+    color:white;
+    border:1px solid #ffffff25;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.quiz button:hover{
+    background:#ff79b030;
+    border-color:var(--pink);
+}
+
+#quizResult{
+    color:var(--pink);
+    margin-top:20px;
+}
+
+/* LETTER BUTTONS */
+
+.open-btn{
+    width:100%;
+    padding:20px;
+    margin:8px 0;
+    background:#ffffff0b;
+    border:1px solid #ffffff25;
+    color:white;
+    border-radius:15px;
+    cursor:pointer;
+    font-size:14px;
+    text-align:left;
+    transition:.3s;
+}
+
+.open-btn:hover{
+    background:#ff79b025;
+}
+
+#openMessage{
+    margin-top:25px;
+    max-width:550px;
+    font-size:17px;
+}
+
+/* FINAL */
+
+.final-heart{
+    font-size:100px;
+    animation:heartbeat 1.5s infinite;
+    filter:drop-shadow(0 0 25px #ff79b0);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    font-size:12px;
+    color:#aaa0ba;
+}
+
+/* FLOATING HEARTS */
+
+.floating{
+    position:fixed;
+    bottom:-30px;
+    color:#ff79b0;
+    pointer-events:none;
+    z-index:10;
+    animation:floatup linear forwards;
+}
+
+@keyframes floatup{
+    to{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* REVEAL */
+
+.hidden{
+    display:none;
+}
+
+.fade{
+    animation:fade .8s ease;
+}
+
+@keyframes fade{
+    from{opacity:0;transform:translateY(20px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+/* FIREWORKS */
+
+#fireworks{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:20;
+}
+
+@media(max-width:600px){
+    section{
+        padding:85px 18px;
+    }
+
+    .glass{
+        padding:23px 18px;
+    }
+
+    .letter{
+        padding:24px 20px;
+        font-size:14px;
+    }
+
+    .time-box{
+        width:65px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+<div class="aurora"></div>
+<canvas id="fireworks"></canvas>
+
+<!-- INTRO -->
+
+<section id="intro">
+
+    <div class="moon"></div>
+
+    <div class="small-title">A little surprise for someone special</div>
+
+    <h1 class="script">Hey Snoor... ❤️</h1>
+
+    <h2 style="font-size:25px;margin-top:10px;">
+        Welcome to our little universe.
+    </h2>
+
+    <p class="intro-text">
+        Ek chhoti si duniya banayi hai maine,<br>
+        sirf ek special insaan ke liye.
+    </p>
+
+    <button class="btn" onclick="enterSite()">
+        Enter Our Universe ✨
+    </button>
+
+    <p style="margin-top:35px;font-size:11px;letter-spacing:2px;">
+        MADE WITH LOVE BY JAGAT
+    </p>
+
+</section>
+
+
+<!-- NEW YEAR -->
+
+<section id="newyear">
+
+    <div class="small-title">A new chapter begins</div>
+
+    <h1 class="script">Hello, 2027!</h1>
+
+    <h2>Another year, another adventure. 💗</h2>
+
+    <p>
+        Calendar change hoga, dates change hongi,<br>
+        lekin meri favourite notification abhi bhi tumhari hi rahegi. 😂
+    </p>
+
+    <div class="countdown" id="countdown">
+        <div class="time-box"><strong id="days">00</strong><span>DAYS</span></div>
+        <div class="time-box"><strong id="hours">00</strong><span>HOURS</span></div>
+        <div class="time-box"><strong id="minutes">00</strong><span>MINUTES</span></div>
+        <div class="time-box"><strong id="seconds">00</strong><span>SECONDS</span></div>
+    </div>
+
+    <p style="font-size:12px;">
+        Every new year is better with a little more love.
+    </p>
+
+</section>
+
+
+<!-- LOVE LETTER -->
+
+<section id="letter">
+
+    <div class="small-title">A message from my heart</div>
+
+    <h2 class="script">Dear Snoor...</h2>
+
+    <div class="glass letter">
+
+        <p>Hey Snoor ❤️,</p>
+
+        <p>
+            Pata hai, mujhe nahi pata 2027 humare liye kaisa hone wala hai.
+            Kitni hasi hogi, kitni silly fights hongi, kitne random conversations
+            honge aur kitni baar ek dusre ko irritate karenge.
+        </p>
+
+        <p>
+            But ek baat zaroor pata hai, I'm genuinely happy that
+            you're a part of my life.
+        </p>
+
+        <p>
+            Tumhare saath normal si conversations bhi kabhi-kabhi
+            special lagti hain. Tumhari voice, tumhari silly baatein,
+            tumhara gussa aur woh cute se nakhre...
+            sabki apni ek jagah hai.
+        </p>
+
+        <p>
+            Kabhi-kabhi hum ek dusre ko samajhne mein fail ho jaate hain,
+            kabhi unnecessary arguments bhi ho jaate hain.
+            But I hope 2027 mein hum sirf ek dusre se pyaar hi nahi,
+            ek dusre ko better understand bhi karein.
+        </p>
+
+        <p>
+            I want more laughter, more memories, more random calls,
+            more late-night conversations and hopefully one day,
+            those moments when we don't have to say goodbye through a screen.
+        </p>
+
+        <p>
+            Thank you for being you.
+            Please apni smile kabhi lose mat karna.
+        </p>
+
+        <p>
+            And haan, 2027 mein thoda kam gussa karna...
+            although mujhe pata hai ye promise tumse hone wala nahi. 😂
+        </p>
+
+        <p>
+            Happy New Year, Snoor. ❤️
+            Let's make this year a beautiful chapter.
+        </p>
+
+        <div class="signature">Your Jagat ❤️</div>
+
+    </div>
+
+</section>
+
+
+<!-- WHY SPECIAL -->
+
+<section id="special">
+
+    <div class="small-title">Little things matter</div>
+
+    <h2>Why You're Special 💗</h2>
+
+    <p>Some things about you that deserve appreciation.</p>
+
+    <div class="grid">
+
+        <div class="glass card">
+            <div class="emoji">🎶</div>
+            <h3>Your Voice</h3>
+            <p>Honestly, tumhari voice sunke mood automatically better ho jaata hai.</p>
+        </div>
+
+        <div class="glass card">
+            <div class="emoji">👀</div>
+            <h3>Your Eyes</h3>
+            <p>In aankhon ki tareef karne ke liye shayad dictionary kam pad jaaye.</p>
+        </div>
+
+        <div class="glass card">
+            <div class="emoji">🌷</div>
+            <h3>Your Smile</h3>
+            <p>Ek smile aur saari unnecessary tension gayab. Magic hai kya?</p>
+        </div>
+
+        <div class="glass card">
+            <div class="emoji">🫶</div>
+            <h3>Your Care</h3>
+            <p>Chhoti-chhoti baaton mein tumhara care karna genuinely matters.</p>
+        </div>
+
+        <div class="glass card">
+            <div class="emoji">✨</div>
+            <h3>Your Personality</h3>
+            <p>Thodi unpredictable, thodi dramatic, but definitely one of a kind.</p>
+        </div>
+
+        <div class="glass card">
+            <div class="emoji">❤️</div>
+            <h3>Just YOU</h3>
+            <p>Har cheez explain nahi karni padti. Some people are simply special.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ROAST -->
+
+<section id="roast">
+
+    <div class="small-title">Warning: Thodi beizzati hone wali hai</div>
+
+    <h2 class="script">Snoor.exe 😂</h2>
+
+    <p>Official report prepared by Jagat.</p>
+
+    <div class="glass roast-card">
+
+        <div class="emoji" style="font-size:45px;">🤣</div>
+
+        <h3 id="roastTitle">The Drama Department</h3>
+
+        <p id="roastText">
+            Madam ka mood samajhne ke liye NASA ki research team chahiye.
+        </p>
+
+        <button class="btn" style="margin-top:25px;" onclick="nextRoast()">
+            Roast Me Again 😂
+        </button>
+
+    </div>
+
+    <p style="font-size:12px;">
+        Disclaimer: Roasting is done with 100% affection.
+    </p>
+
+</section>
+
+
+<!-- PROMISES -->
+
+<section id="promises">
+
+    <div class="small-title">Our 2027 edition</div>
+
+    <h2>Little Promises, Big Love. 💍</h2>
+
+    <p>Tap each promise to make it special.</p>
+
+    <div style="width:100%;max-width:550px;margin-top:25px;">
+
+        <div class="glass promise" onclick="togglePromise(this)">
+            💗 <span>We'll communicate better, even on difficult days.</span>
+        </div>
+
+        <div class="glass promise" onclick="togglePromise(this)">
+            🌷 <span>We'll appreciate little efforts and little moments.</span>
+        </div>
+
+        <div class="glass promise" onclick="togglePromise(this)">
+            🫶 <span>We'll support each other's dreams and goals.</span>
+        </div>
+
+        <div class="glass promise" onclick="togglePromise(this)">
+            😂 <span>We'll fight less over silly things. (Hopefully!)</span>
+        </div>
+
+        <div class="glass promise" onclick="togglePromise(this)">
+            🌙 <span>We'll make time for each other whenever possible.</span>
+        </div>
+
+        <div class="glass promise" onclick="togglePromise(this)">
+            ❤️ <span>We'll keep choosing understanding over ego.</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUIZ -->
+
+<section id="quizSection">
+
+    <div class="small-title">Let's test your knowledge</div>
+
+    <h2>Snoor, Let's Play! 😂</h2>
+
+    <p>Ek mini quiz hai. Dekhte hain tum kitna jaanti ho.</p>
+
+    <div class="glass quiz">
+
+        <h3 id="question">Who is the biggest drama queen?</h3>
+
+        <div id="options"></div>
+
+        <p id="quizResult"></p>
+
+        <button class="btn" style="margin-top:15px;" onclick="nextQuestion()">
+            Next Question →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- OPEN WHEN -->
+
+<section id="letters">
+
+    <div class="small-title">A few words for different moods</div>
+
+    <h2 class="script">Open When...</h2>
+
+    <p>Choose one. Maybe you need to read it today. ❤️</p>
+
+    <div style="max-width:500px;width:100%;margin-top:30px;">
+
+        <button class="open-btn" onclick="openLetter(0)">
+            🌧️ When you're having a bad day
+        </button>
+
+        <button class="open-btn" onclick="openLetter(1)">
+            🥺 When you miss me
+        </button>
+
+        <button class="open-btn" onclick="openLetter(2)">
+            😡 When you're angry with me
+        </button>
+
+        <button class="open-btn" onclick="openLetter(3)">
+            🌙 When you can't sleep
+        </button>
+
+        <button class="open-btn" onclick="openLetter(4)">
+            ❤️ When you need a reminder
+        </button>
+
+    </div>
+
+    <div class="glass hidden fade" id="openMessage"></div>
+
+</section>
+
+
+<!-- FINAL -->
+
+<section id="final">
+
+    <div class="small-title">One last thing...</div>
+
+    <div class="final-heart">❤️</div>
+
+    <h1 class="script">Happy New Year, Snoor!</h1>
+
+    <h2 style="font-size:24px;">
+        Here's to more of us in 2027.
+    </h2>
+
+    <p style="max-width:500px;margin:20px 0 30px;">
+        I don't need a perfect year.
+        I just hope we make it a meaningful one,
+        filled with happiness, understanding and beautiful memories.
+    </p>
+
+    <button class="btn" onclick="finalSurprise()">
+        One Last Surprise? 🎁
+    </button>
+
+    <div id="finalMessage" class="hidden fade" style="margin-top:35px;">
+
+        <div class="script" style="font-size:42px;">
+            It's You, Snoor. Always You. ❤️
+        </div>
+
+        <p style="margin-top:20px;">
+            From random conversations to becoming an important part
+            of each other's lives...
+            what a beautiful little journey.
+        </p>
+
+        <p style="margin-top:20px;">
+            Thank you for being a part of my 2026.
+            Let's make 2027 even more memorable.
+        </p>
+
+        <h2 style="color:#ff79b0;margin-top:30px;">
+            — Jagat ❤️
+        </h2>
+
+    </div>
+
+</section>
+
+<footer>
+    Made with love, a little madness & lots of feelings. ❤️
+    <br><br>
+    SNOOR × JAGAT | 2027
+</footer>
+
+
+<script>
+
+/* ENTER */
+
+function enterSite(){
+
+    document.getElementById("newyear").scrollIntoView({
+        behavior:"smooth"
+    });
+
+    for(let i=0;i<20;i++){
+        setTimeout(createHeart,i*100);
+    }
+}
+
+
+/* STARS */
+
+const canvas=document.getElementById("stars");
+const ctx=canvas.getContext("2d");
+
+let stars=[];
+
+function resizeStars(){
+
+    canvas.width=window.innerWidth;
+    canvas.height=window.innerHeight;
+
+    stars=[];
+
+    for(let i=0;i<130;i++){
+
+        stars.push({
+            x:Math.random()*canvas.width,
+            y:Math.random()*canvas.height,
+            r:Math.random()*1.7,
+            a:Math.random()
+        });
+
+    }
+
+}
+
+function drawStars(){
+
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+
+    stars.forEach(s=>{
+
+        s.a+=0.015;
+
+        ctx.globalAlpha=0.4+Math.abs(Math.sin(s.a))*0.6;
+
+        ctx.fillStyle="white";
+
+        ctx.beginPath();
+        ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+        ctx.fill();
+
+    });
+
+    ctx.globalAlpha=1;
+
+    requestAnimationFrame(drawStars);
+
+}
+
+resizeStars();
+drawStars();
+
+window.addEventListener("resize",resizeStars);
+
+
+/* FLOATING HEARTS */
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.className="floating";
+
+    heart.innerHTML=["❤","♡","💕","✨"][Math.floor(Math.random()*4)];
+
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(12+Math.random()*20)+"px";
+    heart.style.animationDuration=(5+Math.random()*6)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>heart.remove(),11000);
+
+}
+
+setInterval(createHeart,700);
+
+
+/* COUNTDOWN */
+
+function updateCountdown(){
+
+    const target=new Date("January 1, 2027 00:00:00").getTime();
+
+    const now=Date.now();
+
+    const diff=target-now;
+
+    if(diff<=0){
+
+        document.getElementById("countdown").innerHTML=
+        "<h2 class='script'>Happy New Year 2027! 🎉</h2>";
+
+        return;
+
+    }
+
+    document.getElementById("days").textContent=
+    Math.floor(diff/(1000*60*60*24));
+
+    document.getElementById("hours").textContent=
+    Math.floor((diff/(1000*60*60))%24);
+
+    document.getElementById("minutes").textContent=
+    Math.floor((diff/(1000*60))%60);
+
+    document.getElementById("seconds").textContent=
+    Math.floor((diff/1000)%60);
+
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+
+/* ROAST */
+
+const roasts=[
+
+["The Drama Department","Madam ka mood samajhne ke liye NASA ki research team chahiye. 😂"],
+
+["Anger Management","Gussa aisa jaise Jagat ne national level ka crime kar diya ho."],
+
+["Cute Nakhre Unlimited","Ek normal si baat ko 17 episodes ki web series bana dena koi tumse seekhe."],
+
+["Madam's Attitude","Attitude toh dekho... jaise duniya ki saari responsibilities inhi ke shoulders pe hain."],
+
+["Professional Singer","Gaana gaane mein itni talented, lekin Jagat ki baat sunne mein network issue."],
+
+["The Last Word","Argument khatam ho jaaye, lekin madam ka final reply pending hi rehta hai."],
+
+["Special Category","Itna irritate karti ho, phir bhi favourite ho. Ye kaunsa scam hai? ❤️"]
+
+];
+
+let roastIndex=0;
+
+function nextRoast(){
+
+    roastIndex=(roastIndex+1)%roasts.length;
+
+    document.getElementById("roastTitle").textContent=roasts[roastIndex][0];
+
+    document.getElementById("roastText").textContent=roasts[roastIndex][1];
+
+}
+
+
+/* PROMISES */
+
+function togglePromise(el){
+
+    el.classList.toggle("done");
+
+    if(el.classList.contains("done")){
+        el.innerHTML="💖 <span>"+el.querySelector("span").textContent+"</span> ✓";
+    }else{
+        el.innerHTML=el.innerHTML.replace("✓","");
+    }
+
+}
+
+
+/* QUIZ */
+
+const questions=[
+
+{
+q:"Who is the biggest drama queen?",
+o:["Snoor 😂","Jagat 😇","Both equally"],
+a:0
+},
+
+{
+q:"Who has the cutest voice?",
+o:["Snoor 🎶","Obviously Jagat","No comments"],
+a:0
+},
+
+{
+q:"Who gets angry over the smallest things?",
+o:["Snoor 🤣","Jagat","Nobody"],
+a:0
+},
+
+{
+q:"Who is going to win every argument?",
+o:["Snoor, obviously 🙄","Jagat","Google"],
+a:0
+},
+
+{
+q:"Who deserves extra happiness in 2027?",
+o:["Snoor ❤️","Jagat","Both"],
+a:0
+}
+
+];
+
+let qIndex=0;
+
+function loadQuestion(){
+
+    const q=questions[qIndex];
+
+    document.getElementById("question").textContent=q.q;
+
+    const options=document.getElementById("options");
+
+    options.innerHTML="";
+
+    document.getElementById("quizResult").textContent="";
+
+    q.o.forEach((option,i)=>{
+
+        const btn=document.createElement("button");
+
+        btn.textContent=option;
+
+        btn.onclick=()=>{
+
+            document.getElementById("quizResult").textContent=
+            i===q.a
+            ?"Correct! Madam knows everything. 😂❤️"
+            :"Wrong answer! Dobara socho madam. 🤣";
+
+        };
+
+        options.appendChild(btn);
+
+    });
+
+}
+
+function nextQuestion(){
+
+    qIndex=(qIndex+1)%questions.length;
+
+    loadQuestion();
+
+}
+
+loadQuestion();
+
+
+/* OPEN WHEN LETTERS */
+
+const messages=[
+
+"Hey Snoor, bad days are temporary. Please apne aap par unnecessary pressure mat lena. Take your time, breathe and remember ki tumhari happiness bhi important hai. ❤️",
+
+"Distance annoying zaroor hai, but it doesn't make the little moments we share any less meaningful. I hope someday we won't have to miss each other through a screen. 🥺",
+
+"Okay madam, thoda gussa kam kar lo. 😂 Main bhi perfect nahi hoon, but let's not let our ego become bigger than our understanding. ❤️",
+
+"Ab phone side mein rakho, thoda rest karo aur achhi si sleep lo. Kal ek fresh day hai. Good night, Snoor. 🌙",
+
+"In case nobody told you today: You're appreciated, you're important, and you deserve genuine happiness. Never forget that. ❤️"
+
+];
+
+function openLetter(i){
+
+    const box=document.getElementById("openMessage");
+
+    box.classList.remove("hidden");
+
+    box.textContent=messages[i];
+
+    box.classList.remove("fade");
+
+    void box.offsetWidth;
+
+    box.classList.add("fade");
+
+}
+
+
+/* FIREWORKS */
+
+const fw=document.getElementById("fireworks");
+
+const fctx=fw.getContext("2d");
+
+let particles=[];
+
+function resizeFW(){
+
+    fw.width=window.innerWidth;
+
+    fw.height=window.innerHeight;
+
+}
+
+resizeFW();
+
+window.addEventListener("resize",resizeFW);
+
+function burst(){
+
+    const x=Math.random()*fw.width;
+    const y=Math.random()*fw.height*.7;
+
+    for(let i=0;i<35;i++){
+
+        const angle=Math.random()*Math.PI*2;
+
+        const speed=Math.random()*4+1;
+
+        particles.push({
+
+            x,y,
+
+            vx:Math.cos(angle)*speed,
+            vy:Math.sin(angle)*speed,
+
+            life:1,
+
+            color:["#ff79b0","#b89aff","#fff1c7","#ffffff"][Math.floor(Math.random()*4)]
+
+        });
+
+    }
+
+}
+
+function animateFireworks(){
+
+    fctx.clearRect(0,0,fw.width,fw.height);
+
+    particles.forEach((p,i)=>{
+
+        p.x+=p.vx;
+        p.y+=p.vy;
+
+        p.vy+=.025;
+
+        p.life-=.012;
+
+        fctx.globalAlpha=Math.max(0,p.life);
+
+        fctx.fillStyle=p.color;
+
+        fctx.beginPath();
+
+        fctx.arc(p.x,p.y,3,0,Math.PI*2);
+
+        fctx.fill();
+
+        if(p.life<=0)particles.splice(i,1);
+
+    });
+
+    fctx.globalAlpha=1;
+
+    requestAnimationFrame(animateFireworks);
+
+}
+
+animateFireworks();
+
+
+/* FINAL SURPRISE */
+
+function finalSurprise(){
+
+    document.getElementById("finalMessage").classList.remove("hidden");
+
+    for(let i=0;i<8;i++){
+
+        setTimeout(burst,i*250);
+
+    }
+
+    for(let i=0;i<30;i++){
+
+        setTimeout(createHeart,i*100);
+
+    }
+
+    document.getElementById("finalMessage").scrollIntoView({
+        behavior:"smooth",
+        block:"center"
+    });
+
+}
+
+</script>
+
+</body>
+</html>
+```
